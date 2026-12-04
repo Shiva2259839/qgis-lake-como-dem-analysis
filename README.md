@@ -2,8 +2,6 @@
 
 A complete raster and vector GIS workflow on Lake Como (Northern Italy): SRTM DEM preparation, georeferencing of satellite imagery, lake digitisation and area calculation, an elevation profile, a 100 m shoreline protection zone with zonal statistics, a hillshade and a final cartographic layout.
 
-Completed as Exercise 1 of the GIS Intensive Course (M.Sc. Georesources Management, RWTH Aachen University, December 2026).
-
 **Author:** Shivam Shivam\
 **Software:** QGIS 3.44 LTR, GDAL and GRASS processing tools\
 **CRS:** WGS 84 / UTM zone 32N (EPSG:32632)
