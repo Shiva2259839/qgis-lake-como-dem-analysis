@@ -54,7 +54,7 @@ A complete raster and vector GIS workflow on Lake Como (Northern Italy): SRTM DE
 | `maps/LakeComo_Map.png` | Map preview image |
 | `figures/Profile_own.png` | Elevation profile |
 | `vector/` | Lake polygon, profile line, buffer and protection-zone shapefiles |
-| `report/GIS_Exercise1_Report.pdf` | Written report |
+| `report/GIS_Exercise_1.pdf` | Written report |
 | `LakeComo_Ex1.qgz` | QGIS project file |
 
 Raw SRTM tiles and processed rasters are not included because of their size. The tiles can be downloaded free of charge from [USGS EarthExplorer](https://earthexplorer.usgs.gov/).
